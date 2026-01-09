@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://www.chatbase.co/sTTE7eC3pBYC45Mi6VzhT/help"
+  status = 301
+  force = true
